@@ -1,0 +1,12 @@
+# Android
+.gradle/
+build/
+local.properties
+*.apk
+
+# System
+.DS_Store
+Thumbs.db
+
+# CSV data files (optional, remove if want to share data)
+*.csv
